@@ -1,24 +1,9 @@
-# Python
 __pycache__/
-*.pyc
 .venv/
 venv/
-env/
+.env
 *.log
-
-# Selenium
 geckodriver.log
 chromedriver.log
-
-# IDE
 .idea/
 .vscode/
-*.iml
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Secrets
-*.env
-config_local.py
